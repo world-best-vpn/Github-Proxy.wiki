@@ -7,6 +7,6 @@
 ViewTurbo 提供**稳定的海外连接**，让访问 GitHub 变得更加流畅 🌊。无论是**下载代码**、**提交 PR**，还是**克隆大型仓库**，都不会再卡顿。
 
 ## 🚀 解决方案
-- 1️⃣ **开启 ViewTurbo**，连接海外高速节点 🌍。（[🔗 官方网站](https://viewturbo.github.io/web/)）
+- 1️⃣ **开启 ViewTurbo**，连接海外高速节点 🌍。（[🔗 官方网站](https://viewturbo.net)）
 - 2️⃣ **访问 GitHub 官网**（[🔗 github.com](https://github.com)）。
 - 3️⃣ **畅享无障碍的代码托管体验** 🏆！
